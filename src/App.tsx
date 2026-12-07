@@ -1,8 +1,8 @@
-import Home from './pages/Home'
-import './App.css'
-import Nav from './components/Nav'
-import { Route, Routes } from 'react-router-dom'
-import Animals from './pages/Animals'
+import Home from "./pages/Home";
+import "./App.css";
+import Nav from "./components/Nav";
+import { Route, Routes } from "react-router-dom";
+import Animals from "./pages/Animals";
 
 function App() {
   return (
@@ -12,11 +12,11 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/animals" element={<Animals />} />
         </Routes>
-      </main >
+      </main>
 
       <Nav />
-    </div >
-  )
+    </div>
+  );
 }
 
-export default App
+export default App;

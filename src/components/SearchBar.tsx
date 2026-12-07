@@ -7,7 +7,7 @@ type SearchBarProps = {
 
 function SearchBar({ value, onChange }: SearchBarProps) {
   return (
-    <div className="flex items-center mt-4 w-full rounded-lg border p-2">
+    <div className="flex items-center mt-4 w-full rounded-lg border p-2 bg-[var(--offbackground)]">
       <Search className="mr-3" />
       <input
         value={value}

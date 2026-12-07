@@ -12,13 +12,17 @@ function Link({ children, to }: LinkProps) {
   return (
     <DomLink
       to={to}
-      className={` flex flex-col items-center active:bg-[var(--accent)] ${isActive ? "text-[var(--accent)]" : ""} `}>      {children}
+      className={`flex flex-col items-center justify-center gap-1 text-xs ${
+        isActive ? "text-[var(--accent)]" : ""
+      }`}
+    >
+      {children}
     </DomLink>
   );
 }
 function Nav() {
   return (
-    <nav className="nav flex justify-between p-4 border-t border-[var(--border)] bg-[var(--surface)] text-[var(--text)] shrink-0">
+    <nav className="grid grid-cols-5 border-t border-[var(--border)] bg-[var(--surface)] p-4">
       <Link to="/">
         <Home />
         Dashboard

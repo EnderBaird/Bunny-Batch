@@ -6,12 +6,12 @@ import RestaurantDelivery from "../components/RestaurantDelivery"
 function Home() {
   return (
     <div className="p-6">
-      <section className="flex flex-col items-center">
-        <h1 className="text-3xl font-bold ">
-          Dashboard
-        </h1>
-        <p>Rabbitry at a glance</p>
-      </section>
+
+      <h1 className="text-3xl font-bold ">
+        Dashboard
+      </h1>
+      <p>Rabbitry at a glance</p>
+
       <section className="my-6 flex flex-col justify-center gap-4">
         <Card
           icon={<SquareCheck />}
