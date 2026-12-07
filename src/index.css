@@ -2,8 +2,8 @@
 
 :root {
   --background: #f7f3ee;
+  --offbackground: #f1ebe4;
   --surface: #fffdfc;
-  --offbackground: #f7f3ee;
   --text: #2b211b;
   --primary: #7a4e2d;
   --accent: #c9784a;
@@ -18,7 +18,7 @@
   letter-spacing: 0.18px;
   color-scheme: light dark;
   color: var(--text);
-  background: var(--bg);
+  background: var(--background);
   font-synthesis: none;
   text-rendering: optimizeLegibility;
   -webkit-font-smoothing: antialiased;
@@ -31,9 +31,9 @@
 
 @media (prefers-color-scheme: dark) {
   :root {
-    --background: #1f1a17;
-    --surface: #2b2420;
+    --background: #0f0f0f;
     --offbackground: #1f1a17;
+    --surface: #2b2420;
     --text: #f6efe8;
     --primary: #c48a62;
     --accent: #e09a6e;
